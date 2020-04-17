@@ -2,12 +2,12 @@
 
 Here you can find the feature specifications and requirements for Milestones.
 
-System Features
+## System Features
 
-The car moves
+### The car moves
 
-The car moves remotely
+### The car moves remotely
 
-The car reacts to obstacles
+### The car reacts to obstacles
 
-The car is connected to a map
+### The car is connected to a map
