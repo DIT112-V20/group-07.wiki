@@ -17,6 +17,9 @@ Short Descriptive text explaining goals and motivation behind this milestone
 - By testing we have come up with an offset angle to make the car go more straight. The car tend to go more to the right 
   when driving forward than backwords. The offset angles are therfore hardcoded to be -11.5 for moving forward and -6.7 
   when moving backwards.  
--
+- By hardcoding a distance in centimeters and use already existing methods for the libraries we were able to make the car 
+ drive the distance we wanted. 
+- By using the method car.setSpeed(); we were able to make the car move both backwords and forwards by using either a 
+ positive or a negative speed between 0-100.
 
 ## User Scenarios
