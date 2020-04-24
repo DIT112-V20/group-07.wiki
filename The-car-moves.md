@@ -8,9 +8,9 @@ Short Descriptive text explaining goals and motivation behind this milestone
 - As a driver, I want the car to be able to move forward, so that I can move.
 - As a driver, I want the car to be able to move backwards, so that I don't have to do a 180 degrees turn every time I 
   want to move in the opposite direction.
+- As a driver, I want the car to be able to brake so that I can avoid crashing into walls.
 - As a driver, I want the car to be able to turn left so that I can move to the left.
 - As a driver, I want the car to be able to turn right so that I can move to the right.
-- As a driver, I want the car to be able to brake so that I can avoid crashing into walls.
 
 
 ## Implementation
@@ -19,7 +19,8 @@ Short Descriptive text explaining goals and motivation behind this milestone
   when moving backwards.  
 - By hardcoding a distance in centimeters and use already existing methods for the libraries we were able to make the car 
  drive the distance we wanted. 
-- By using the method car.setSpeed(); we were able to make the car move both backwords and forwards by using either a 
- positive or a negative speed between 0-100.
+- By using the method car.setSpeed(); we were able to make the car move backwords, forwards and stopping by using either a 
+ negative or possitive speed between -100 to +100 including 0 for stopping.
+- To make the car turn left and right we used the methods car.setSpeed(); and car.setAngle(); the speed works the same way as for driwing forward/backword. The angle are set to negative degres fro turing left and positive degres for turing right.
 
 ## User Scenarios
