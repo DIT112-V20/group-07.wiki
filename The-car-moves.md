@@ -3,7 +3,6 @@ Short Descriptive text explaining goals and motivation behind this milestone
 ## User Stories
 - As a driver I want it so that when the car is moving forwards its moving straight, not tending to the right or left, so 
   that I can go straight.
-- As a driver, I want the car to be able to configure a speed limit, so that I do not drive too fast.
 - As a driver, I want the car to be able to configure the car to drive a certain distance, so that I can order the car to 
   move to a precise location.
 - As a driver, I want the car to be able to move forward, so that I can move.
@@ -15,5 +14,9 @@ Short Descriptive text explaining goals and motivation behind this milestone
 
 
 ## Implementation
+- By testing we have come up with an offset angle to make the car go more straight. The car tend to go more to the right 
+  when driving forward than backwords. The offset angles are therfore hardcoded to be -11.5 for moving forward and -6.7 
+  when moving backwards.  
+-
 
 ## User Scenarios
