@@ -3,8 +3,10 @@ Short Descriptive text explaining goals and motivation behind this milestone
 ### [User Stories](https://github.com/DIT112-V20/group-07/milestone/3?closed=1)
 
 ## Implementation
+- To get the desired driving commands from the user we developed an android app with sliders that represent the steering angle and driving speed
+- To get these commands of the app to the car, the commands are written to the bluetooth stream
+- On the cars side the commands are parsed into methods calls to move the car
+- When the car looses connection it stops by a callback method
 
-### Controlling the car
--
-- 
 ## Value delivered
+- 
