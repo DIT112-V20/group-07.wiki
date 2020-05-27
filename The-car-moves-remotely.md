@@ -9,4 +9,6 @@ Short Descriptive text explaining goals and motivation behind this milestone
 - When the car looses connection it stops by a callback method
 
 ## Value delivered
-- 
+- Controlling the car based on users input in real time
+- Controlling the car wirelessly
+- User friendly and mobile UI
