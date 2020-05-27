@@ -1,5 +1,3 @@
-Short Descriptive text explaining goals and motivation behind this milestone
-
 ### [User Stories](https://github.com/DIT112-V20/group-07/milestone/5?closed=1)
 
 ## Implementation
@@ -12,6 +10,9 @@ Short Descriptive text explaining goals and motivation behind this milestone
 ### GPS
 - The NMEA data from the GPS module is parsed into an accessible data format constantly
 - The latitude and longitude values are written to the bluetooth stream once every second if the data is valid
-- On the apps side the values are received, split up and made accessible for the map
+- On the app side the values are received, split up and made accessible for the map
 
-## User Scenarios
+## Value delivered
+- Visualization of where the car is in the real world
+- Planning of driving itinerary 
+- Ability to choose destination
