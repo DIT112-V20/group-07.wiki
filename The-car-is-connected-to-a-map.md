@@ -3,6 +3,10 @@ Short Descriptive text explaining goals and motivation behind this milestone
 ### [User Stories](https://github.com/DIT112-V20/group-07/milestone/5?closed=1)
 
 ## Implementation
+-To make a map appear in the app we had to use Google Maps API. We created an API key then implemented a new screen in our app that contained a Google Map.
 - To show the location of the car on the map, we sent coordinates from the GPS on the car to the App. We then displayed the location by using a green marker on the map.
+-To be able to create a path between 2 points we used the Polylines function which is part of the Google Map package. Poylines are created by using the latitude and longitude of two or more points, and then linking those points together.
 - To get the path to follow existing roads we used the Google Directions API. We sent a request to Google Directions which returns a string of places that are connected together which inturn creates a path between the two markers on the map.
+
+
 ## User Scenarios
