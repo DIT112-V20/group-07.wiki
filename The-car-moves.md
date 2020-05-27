@@ -8,7 +8,7 @@ Short Descriptive text explaining goals and motivation behind this milestone
   when moving backwards.  
 - By hardcoding a distance in centimeters and use already existing methods for the libraries we were able to make the car 
  drive the distance we wanted. 
-- By using the method car.setSpeed(); we were able to make the car move backwords, forwards and stopping by using either a 
+- By using the method car.setSpeed(); we were able to make the car move backwards, forwards and stopping by using either a 
  negative or possitive speed between -100 to +100 including 0 for stopping.
 - To make the car turn left and right we used the methods car.setSpeed(); and car.setAngle(); the speed works the same way as for driwing forward/backword. The angle are set to negative degres fro turing left and positive degres for turing right.
 
