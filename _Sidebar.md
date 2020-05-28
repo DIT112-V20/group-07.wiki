@@ -1,4 +1,4 @@
-[Home] (https://github.com/DIT112-V20/group-07/wiki)
+[Home](https://github.com/DIT112-V20/group-07/wiki)
 1. [The car moves](https://github.com/DIT112-V20/group-07/wiki/The-car-moves)
 2. [The car moves remotely](https://github.com/DIT112-V20/group-07/wiki/The-car-moves-remotely)
 3. [The car reacts to obstacles](https://github.com/DIT112-V20/group-07/wiki/The-car-reacts-to-obstacles)
