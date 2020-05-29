@@ -13,4 +13,6 @@ Delivering goods in an urban environment is a challenge. There are many solution
 
 ### [The car reacts to obstacles](https://github.com/DIT112-V20/group-07/wiki/The-car-reacts-to-obstacles)
 
+### [The car reacts to obstacles](https://github.com/DIT112-V20/group-07/wiki/The-car-reacts-to-obstacles)
+
 ### [The car is connected to a map](https://github.com/DIT112-V20/group-07/wiki/The-car-is-connected-to-a-map)
