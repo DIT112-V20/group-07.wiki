@@ -1,6 +1,7 @@
 Short Descriptive text explaining goals and motivation behind this milestone
 
 ### [User Stories](https://github.com/DIT112-V20/group-07/milestone/2?closed=1)
+Please press the 'User Stories' header to see all issues related to the milestone.
 
 ## Implementation
 - By testing we have come up with an offset angle to make the car go more straight. The car tend to go more to the right 
