@@ -1,6 +1,6 @@
 [Home](https://github.com/DIT112-V20/group-07/wiki)
-1. [Our Process](https://github.com/DIT112-V20/group-07/wiki/Our-Development-Process)
-2. [Defining the Project](https://github.com/DIT112-V20/group-07/wiki/Our-Development-Process)
+1. [Our Development Process](https://github.com/DIT112-V20/group-07/wiki/Our-Development-Process)
+2. [Defining the Project](https://github.com/DIT112-V20/group-07/wiki/Defining-the-Project)
 3. [The car moves](https://github.com/DIT112-V20/group-07/wiki/The-car-moves)
 4. [The car moves remotely](https://github.com/DIT112-V20/group-07/wiki/The-car-moves-remotely)
 5. [The car reacts to obstacles](https://github.com/DIT112-V20/group-07/wiki/The-car-reacts-to-obstacles)
