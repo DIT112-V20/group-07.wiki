@@ -1,5 +1,5 @@
 ### [User Stories](https://github.com/DIT112-V20/group-07/milestone/5?closed=1)
-Please press the 'User Stories' header to see all issues related to the milestone.
+Please press the _'User Stories'_ header to see all issues related to the milestone.
 
 ## Implementation
 ### App
