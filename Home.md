@@ -11,7 +11,7 @@ Delivering goods in an urban environment is a challenge. There are many solution
 
 ### [The car moves remotely](https://github.com/DIT112-V20/group-07/wiki/The-car-moves-remotely)
 
-### [The car reacts to obstacles](https://github.com/DIT112-V20/group-07/wiki/The-car-reacts-to-obstacles)
+### [The App has Two Interfaces](https://github.com/DIT112-V20/group-07/wiki/The-app-can-support-end-users-and-drivers)
 
 ### [The car reacts to obstacles](https://github.com/DIT112-V20/group-07/wiki/The-car-reacts-to-obstacles)
 
