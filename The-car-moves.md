@@ -3,6 +3,7 @@
 Please press the _'User Stories'_ header to see all issues related to the milestone.
 
 ## Implementation
+###Car 
 - By testing, we have come up with an offset angle to make the car go more straight. The car tend to go more to the right 
   when driving forward than backwards. The offset angles are therefore hardcoded to be -11.5 for moving forward and -6.7 
   when moving backwards.  
