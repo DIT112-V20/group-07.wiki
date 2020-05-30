@@ -21,7 +21,8 @@ Delivering goods in an urban environment is a challenge. There are many solution
 [Maximilien Uddgren](https://github.com/WhiteMaken), qqq
 
 ### Contact 
-qqq
+To contact the team with questions regarding the 007-project, please create an issue and a team member will assist you with your inquiry. To contact the team regarding questions of the Smartcar platform, please direct your questions towards [@platisd](https://github.com/platisd). To come in contact with individual team members we have linked their profiles on this page. The rest is up to you, good luck! 
+
 ## System Features
 
 ### [The Car Moves](https://github.com/DIT112-V20/group-07/wiki/The-car-moves)
