@@ -17,3 +17,10 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 - Controlling the car wirelessly
 - User-friendly and mobile UI
 - Have the user drive the car effortless as a (toy) remote-controlled car 
+
+## Requeirments 
+### Functional Requierments 
+- qqq
+
+### Non-Functional Requierments 
+- qqq
