@@ -3,7 +3,7 @@ The course introduces a project, based on a problem-based learning approach, gui
 
 The students shall implement the software part based on the design, test, and demonstrate the results. In this course, the students learn to analyze the demands of a customer, capture these in a software requirements specification including quality requirements, and to design and develop software from this analysis. The students train their skills in requirements analysis, software design, quality analysis, programming, and testing. During the work, the students will utilize modern techniques, methods, and approaches for system and software development and project management. The system aspects integrated into the software implementation will be in the focus of the project.
 
-##Project Theme
+## Project Theme
 The teacher [@platisd](https://github.com/platisd) has developed a software library that enables its users to control RC and autonomous vehicles. He wants the students to develop an MVP that demonstrates the library's capabilities, by integrating the software to a hardware platform within a multi-tier system. This will show potential buyers the wide range of problems they can solve using the library.
 ##Learning outcomes
 * The students will learn how to design, develop software, and to manage projects
