@@ -3,7 +3,7 @@
 Here you can find the feature specifications and requirements for our Milestones.
 
 ## Project Description
-qqq
+This project has been part of the course '_Mini Project: Systems Development'_ in the program Software Engineering and Management at the University of Gothenburg and Chalmers University of Technology. The course is 7,5 HEC (credits) and aims to provide the students with hands-on experience in software project development.  
 
 ### Team Members
 [Oscar Hjern](https://github.com/oscarhjern), is a first-year student in Software Engineering and Management at the University of Gothenburg. He likes processes and has during the project acted as SCRUM Master to keep meetings efficient and to the point. During the project has he been part of #TeamCar and spent most of his time developing the "drive-around-obstacle" method, which turned out to be a hassle.
