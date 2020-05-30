@@ -16,3 +16,10 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 ## Value Delivered
 - Preventing the car from driving into obstacles 
 - Assisting the driver to not destroy the car 
+
+## Requeirments 
+### Functional Requierments 
+- qqq
+
+### Non-Functional Requierments 
+- qqq
