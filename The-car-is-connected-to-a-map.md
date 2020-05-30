@@ -17,3 +17,10 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 - Visualization of where the car is in the real world
 - Planning of driving itinerary 
 - Ability to choose destination
+
+## Requeirments 
+### Functional Requierments 
+- qqq
+
+### Non-Functional Requierments 
+- qqq
