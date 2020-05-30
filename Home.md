@@ -32,4 +32,4 @@ qqq
 
 ### [The Car is Connected to a Map](https://github.com/DIT112-V20/group-07/wiki/The-car-is-connected-to-a-map)
 
-### [The App has Two Interfaces](https://github.com/DIT112-V20/group-07/wiki/The-app-can-support-end-users-and-drivers)
+### [The Car has Two Interfaces](https://github.com/DIT112-V20/group-07/wiki/The-app-can-support-end-users-and-drivers)
