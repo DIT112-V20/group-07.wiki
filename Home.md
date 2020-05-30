@@ -2,6 +2,19 @@
 
 Here you can find the feature specifications and requirements for our Milestones.
 
+## System Features
+
+### [The Car Moves](https://github.com/DIT112-V20/group-07/wiki/The-car-moves)
+
+### [The Car Moves Remotely](https://github.com/DIT112-V20/group-07/wiki/The-car-moves-remotely)
+
+### [The Car Reacts to Obstacles](https://github.com/DIT112-V20/group-07/wiki/The-car-reacts-to-obstacles)
+
+### [The Car is Connected to a Map](https://github.com/DIT112-V20/group-07/wiki/The-car-is-connected-to-a-map)
+
+### [The App has Two Interfaces](https://github.com/DIT112-V20/group-07/wiki/The-app-can-support-end-users-and-drivers)
+
+
 ## Project Description
 This project has been part of the course '_Mini Project: Systems Development'_ in the program Software Engineering and Management at the University of Gothenburg and Chalmers University of Technology, during the spring of 2020. The course is 7,5 HEC (credits) and aims to provide the students with hands-on experience in software project development, by using problem-based learning. The goal of the student team was to develop a proof of concept (MVP) that demonstrates the Smartcar library's capabilities, provided by [@platisd](https://github.com/platisd), by integrating the software to a hardware platform within a multi-tier system. Because of Convid-19 have the project-course been taught online and the team has completed the project remotely.   
 
@@ -20,15 +33,3 @@ This project has been part of the course '_Mini Project: Systems Development'_ i
 
 ## Vision
 Delivering goods in an urban environment is a challenge. There are many solutions out there that do their job but leave room for improvement. Our vision is to build an automated system for delivering goods to the end customer. This means that a user can place an order and gets it delivered by autonomous vehicles. 
-
-## System Features
-
-### [The Car Moves](https://github.com/DIT112-V20/group-07/wiki/The-car-moves)
-
-### [The Car Moves Remotely](https://github.com/DIT112-V20/group-07/wiki/The-car-moves-remotely)
-
-### [The Car Reacts to Obstacles](https://github.com/DIT112-V20/group-07/wiki/The-car-reacts-to-obstacles)
-
-### [The Car is Connected to a Map](https://github.com/DIT112-V20/group-07/wiki/The-car-is-connected-to-a-map)
-
-### [The App has Two Interfaces](https://github.com/DIT112-V20/group-07/wiki/The-app-can-support-end-users-and-drivers)
