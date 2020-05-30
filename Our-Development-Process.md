@@ -1,4 +1,10 @@
-## qqq
-### qqq
-- qqq
+One of the prerequisites for the project was to have an agile development process where we continuously added features. We have during the project created structures and processes that allow for that, and to work efficiently together. Because of that, and since we were curious about what true agile development looked like we decided to follow the SCRUM methodology. We created a SCRUM master, added ceremonies that fitted our weekly schedule, and an efficient decision-making process. Since we made the effort, we decided to share our development process for future reference and inspiration for future projects. Lastly, we divided the team into work-groups responsible for a subgroup of issues. Most of the time the division was; #TeamCar, #TeamConnection and #TeamApp.   
 
+### SCRUM 
+From the [SCRUM](https://www.scrum.org/resources/what-is-scrum) methodology, we took three major ceremonies, the weekly sprint planning meeting, the stand-up meeting, and the sprint retrospective. The sprint planning meeting was divided into two meetings, to fit with the deadlines in the course. The plan was to create the backlog during the week when we were working on issues, but usually, we created them just before or during the sprint retrospective. Something we would do differently if we would do the project again. During the retrospective, we talked about the vision of the project since it slightly changed week after week.    
+
+### Weekly Schedule  
+We started our week on Fridays by creating issues for the week to come. In that meeting, we also agreed on the schedule for the next week. On Mondays, we usually had (the extended part of) the sprint planning meeting where we broke down issues into concrete tasks and split the work between team members. On Wednesdays, we had an extended work session that started with a quick stand-up meeting. The meeting was designed to allow 
+
+### Decision Making  
+- qqq
