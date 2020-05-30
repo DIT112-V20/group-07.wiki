@@ -1,4 +1,4 @@
-# Welcome to the group-07 wiki!
+# Welcome to the Wiki-page of Team 007!
 ![TeamLogo](https://cdn.discordapp.com/attachments/713314260222214226/714407241121398794/007.png)
 
 Here you can find the feature specifications and requirements for our Milestones. To see a summary of Milestones and their related issues please press: [HERE](https://github.com/DIT112-V20/group-07/milestones?state=closed)
