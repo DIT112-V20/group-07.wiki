@@ -5,7 +5,8 @@ The students shall implement the software part based on the design, test, and de
 
 ## Project Theme
 The teacher [@platisd](https://github.com/platisd) has developed a software library that enables its users to control RC and autonomous vehicles. He wants the students to develop an MVP that demonstrates the library's capabilities, by integrating the software to a hardware platform within a multi-tier system. This will show potential buyers the wide range of problems they can solve using the library.
-##Learning outcomes
+
+## Learning outcomes
 * The students will learn how to design, develop software, and to manage projects
 * Define software in a system context
 * Describe system requirements, system and software design, and relations between the requirements and software design
