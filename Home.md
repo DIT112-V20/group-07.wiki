@@ -1,6 +1,6 @@
 # Welcome to the group-07 wiki!
 
-Here you can find the feature specifications and requirements for Milestones.
+Here you can find the feature specifications and requirements for our Milestones.
 
 ## Vision
 Delivering goods in an urban environment is a challenge. There are many solutions out there that do their job but leave room for improvement. Our vision is to build an automated system for delivering goods to the end customer. This means that a user can place an order and gets it delivered by autonomous vehicles. 
