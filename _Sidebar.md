@@ -5,4 +5,4 @@
 4. [The Car Moves Remotely](https://github.com/DIT112-V20/group-07/wiki/The-car-moves-remotely)
 5. [The Car Reacts to Obstacles](https://github.com/DIT112-V20/group-07/wiki/The-car-reacts-to-obstacles)
 6. [The Car is Connected to a Map](https://github.com/DIT112-V20/group-07/wiki/The-car-is-connected-to-a-map)
-7. [The App has Two Interfaces](https://github.com/DIT112-V20/group-07/wiki/The-app-can-support-end-users-and-drivers)
+7. [The Car has Two Interfaces](https://github.com/DIT112-V20/group-07/wiki/The-app-can-support-end-users-and-drivers)
