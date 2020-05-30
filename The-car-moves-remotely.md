@@ -15,3 +15,4 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 - Controlling the car based on users input in real-time
 - Controlling the car wirelessly
 - User-friendly and mobile UI
+- Have the user drive the car effortless as a (toy) remote-controlled car 
