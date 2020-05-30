@@ -8,9 +8,10 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 - To get these commands of the app to the car, the commands are written to the Bluetooth stream
 
 ### Car
-- qqq
-- On the side of the car, the commands are parsed into methods calls to move the car
+- On the side of the car, the input is read from the Bluetooth Serial 
+- The commands are translated and parsed into methods calls, to move and control the car
 - When the car loses connection it stops by a callback method
+- Blinking light indicates that the car is connected to Bluetooth 
 ## Value delivered
 - Controlling the car based on users input in real-time
 - Controlling the car wirelessly
