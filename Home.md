@@ -1,8 +1,7 @@
 # Welcome to the group-07 wiki!
-Here you can find the feature specifications and requirements for our Milestones. To see a summary of Milestones and their related issues please press: [HERE](https://github.com/DIT112-V20/group-07/milestones?state=closed)
-
 ![TeamLogo](https://cdn.discordapp.com/attachments/713314260222214226/714407241121398794/007.png)
 
+Here you can find the feature specifications and requirements for our Milestones. To see a summary of Milestones and their related issues please press: [HERE](https://github.com/DIT112-V20/group-07/milestones?state=closed)
 ## Project Description
 This project has been part of the course '_Mini Project: Systems Development'_ in the program Software Engineering and Management at the University of Gothenburg and Chalmers University of Technology, during the spring of 2020. The course is 7,5 HEC (credits) and aims to provide the students with hands-on experience in software project development, by using problem-based learning. The goal of the student team was to develop a proof of concept (MVP) that demonstrates the Smartcar library's capabilities, provided by [@platisd](https://github.com/platisd), by integrating the software to a hardware platform within a multi-tier system. Because of Convid-19 have the project-course been taught online and the team has completed the project remotely.
 
