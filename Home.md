@@ -6,7 +6,17 @@ Here you can find the feature specifications and requirements for our Milestones
 qqq
 
 ### Team Members
+[Oscar Hjern](https://github.com/oscarhjern), Is a first-year student in Software Engineering and Management at the University of Gothenburg. He likes processes and has during the project acted as SCRUM Master to keep meetings efficient and to the point. During the project has he been part of #TeamCar and spent most of his time developing the "drive-around-obstacle" method, which turned out to be a hassle.
 
+[Maja Wennroth](https://github.com/majawennroth), qqq   
+
+[Mikael Höije](https://github.com/mikaelhoije), qqq
+
+[Jakob Sixten](https://github.com/sijakob), qqq
+
+[Johann Tammen](https://github.com/johann-tam), qqq 
+
+[Maximilien Uddgren](https://github.com/WhiteMaken), qqq
 
 ## Vision
 Delivering goods in an urban environment is a challenge. There are many solutions out there that do their job but leave room for improvement. Our vision is to build an automated system for delivering goods to the end customer. This means that a user can place an order and gets it delivered by autonomous vehicles. 
