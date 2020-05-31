@@ -5,15 +5,15 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 
 ## Requirements 
 ### Functional Requirements 
-FR1. The end-user should have access to an interface that allows them to set a delivery location.
-FR2. The driver should have access to an interface that allows them to drive the car.
-FR3. The application should contain interfaces for both the end-user and the driver.
-FR4. The user should be able to choose whether they are a driver or an end-user.
+1. The end-user should have access to an interface that allows them to set a delivery location.
+2. The driver should have access to an interface that allows them to drive the car.
+3. The application should contain interfaces for both the end-user and the driver.
+4. The user should be able to choose whether they are a driver or an end-user.
 
 
 ### Non-Functional Requirements 
-NFR1. The user should be able to choose to set a delivery location by typing their address.
-NFR2. 90% of end-users should be able to set a delivery location on their first try.
+1. The user should be able to choose to set a delivery location by typing their address.
+2. 90% of end-users should be able to set a delivery location on their first try.
 
 
 ## Implementation
