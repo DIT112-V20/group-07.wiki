@@ -14,9 +14,9 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 8. The car should be able to drive a specified distance 
 
 ### Non-Functional Requirements 
-10. The car should not deviate more than 5° from a straight line when driving forward 
-11. The car should not deviate more than 5° from a straight line when driving backward 
-12. The car should not deviate more than 3 cm from the specified distance when driving a specified distance 
+1. The car should not deviate more than 5° from a straight line when driving forward 
+2. The car should not deviate more than 5° from a straight line when driving backward 
+3. The car should not deviate more than 3 cm from the specified distance when driving a specified distance 
 
 ## Implementation
 ### Car 
