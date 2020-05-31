@@ -2,8 +2,8 @@
 ### [User Stories](https://github.com/DIT112-V20/group-07/milestone/3?closed=1)
 Please press the _'User Stories'_ header to see all issues related to the milestone.
 
-## Requeirments 
-### Functional Requierments
+## Requirements 
+### Functional Requirements
 1. The car should be able to connect to a remote controller
 2. The car should be able to be stopped remotely
 3. The car should be able to drive forward on a remote command
@@ -12,7 +12,7 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 6. The app should allow drivers to manually connect to a Smartcar
 7. The car should stop when the remote connection is lost
 
-### Non-Functional Requierments 
+### Non-Functional Requirements 
 8. The car control buttons in the app should be easy to understand for 90 percent of drivers
 9. The app should be usable and look similar on different phone sizes
 10. The app should be aesthetically pleasing for 80 percent of app users
