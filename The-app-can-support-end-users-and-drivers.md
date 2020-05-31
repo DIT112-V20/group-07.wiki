@@ -12,9 +12,13 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 - The search bar offers a precise way to set you delivery address.
 - The driver has a specific interface that matches their need, controller and delivery address.
 
-## Requeirments 
-### Functional Requierments 
-- qqq
+## Requirements 
+### Functional Requirements 
+- The end-user should have access to an interface that allows him to set a delivery location.
+- The driver should have access to an interface that allows him to drive the car.
+- The application should contain interfaces for both the end-user and the driver.
+- The user should be able to choose whether he's a driver or an end-user.
 
-### Non-Functional Requierments 
-- qqq
+
+### Non-Functional Requirements 
+- The user should be able to choose to set a delivery location by typing his adress.
