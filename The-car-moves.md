@@ -27,5 +27,5 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 - The car should be able to drive a specified distance 
 
 ### Non-Functional Requierments 
-- qqq
+- 
 
