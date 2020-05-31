@@ -21,9 +21,9 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 - To get the path to follow existing roads we used the Google Directions API. We sent a request to Google Directions which returns a string of places that are connected together which in turn creates a path between the two markers on the map.
 
 ### GPS
-- The NMEA data from the GPS module is parsed into an accessible data format constantly
-- The latitude and longitude values are written to the bluetooth stream once every second if the data is valid
-- On the app side the values are received, split up and made accessible for the map
+- The NMEA data from the GPS module is parsed into an accessible data format constantly.
+- The latitude and longitude values are written to the bluetooth stream once every second if the data is valid.
+- On the app side the values are received, split up and made accessible for the map.
 
 ## Value delivered
 - Visualization of where the car is in the real world
