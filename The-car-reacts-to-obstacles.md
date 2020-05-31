@@ -18,8 +18,17 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 - Assisting the driver to not destroy the car 
 
 ## Requeirments 
-### Functional Requierments 
-- qqq
+### Functional Requirements 
+- The car should detect obstacles in front of the car 
+- The car should detect obstacles to the left of the car 
+- The car should detect obstacles to the right of the car 
+- The car should stop when it detects an obstacle that is closer than 15 cm in front of the car 
+- The car should not react to input from the user while avoiding an obstacle 
+- The should drive around the obstacle and stop in line with the direction it was driving 
+- The car should evaluate if there is objects on either side of the car when it has stopped because of an object in front of the car 
+- The car should turn 180° if there are objects of either side of the car when it has stopped because of an object in front of the car  
+- The car should turn to the left if there is no object on the left side of the car when it has stopped because of an object in front of the car  
+- The car should turn to the right if there is no object on the right side of the car when it has stopped because of an object in front of the car  
 
-### Non-Functional Requierments 
+### Non-Functional Requirements 
 - qqq
