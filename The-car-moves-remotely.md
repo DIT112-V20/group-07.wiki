@@ -27,7 +27,7 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 - The vertical slider for the speed is set to only accept 20 percent increments
 - The horizontal slider for the steering is set to only accept 5 percent increments
 - To get the speed and steering commands of the app to the car, the commands are written to the Bluetooth stream
-- Simple drive and stop commands can be sent by pressing the 'START' or 'STOP' button
+- Simple drive and stop commands can be sent by pressing the 'START' or 'STOP' buttons
 - To represent a consistent color scheme we used a James Bond color scheme (Grey, Gold, Black and blood red)  
 
 ### Car
