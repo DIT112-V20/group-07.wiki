@@ -13,11 +13,11 @@ To contact the team with questions regarding the 007-project, please create an i
 
 ### Team Members
 * [Oscar Hjern](https://github.com/oscarhjern)
-* [Maja Wennroth](https://github.com/majawennroth)   
 * [Mikael Höije](https://github.com/mikaelhoije)
 * [Jakob Sixten](https://github.com/sijakob)
 * [Johann Tammen](https://github.com/johann-tam) 
 * [Maximilien Uddgren](https://github.com/WhiteMaken)
+* [Maja Wennroth](https://github.com/majawennroth)
 
 ## System Features
 
@@ -29,4 +29,4 @@ To contact the team with questions regarding the 007-project, please create an i
 
 ### [The Car is Connected to a Map](https://github.com/DIT112-V20/group-07/wiki/The-car-is-connected-to-a-map)
 
-### [The Car has Two Interfaces](https://github.com/DIT112-V20/group-07/wiki/The-app-can-support-end-users-and-drivers)
+### [The App has Two Interfaces](https://github.com/DIT112-V20/group-07/wiki/The-app-can-support-end-users-and-drivers)
