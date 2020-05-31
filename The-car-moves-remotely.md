@@ -17,7 +17,7 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 2. The app should be usable and look similar on different phone sizes.
 3. The app should be aesthetically pleasing for 80 percent of app users.
 4. The app should have a consistent color scheme to 90 percent of app users.
-5. The buttons in the app should have rounded buttons.
+5. The buttons in the app should have rounded corners.
 6. The home screen of the app should show the logo of this project.
 
 ## Implementation
@@ -34,7 +34,8 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 - On the side of the car, the input is read from the Bluetooth Serial 
 - The commands are translated and parsed into methods calls, to move and control the car
 - When the car loses connection it stops by a callback method
-- Blinking light indicates that the car is connected to Bluetooth 
+- A constant blue light indicates that the car is connected to Bluetooth, a blinking that the connection was lost
+
 ## Value delivered
 - Controlling the car based on users input in real-time
 - Controlling the car wirelessly
