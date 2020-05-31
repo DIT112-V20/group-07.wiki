@@ -13,18 +13,22 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 7. The car should stop when the remote connection is lost
 
 ### Non-Functional Requierments 
-1. The car control buttons in the app should be easy to understand for 90 percent of drivers
-2. The app should be usable and look similar on different phone sizes
-3. The app should be aesthetically pleasing for 80 percent of app users
-4. The app should have a consistent color scheme to 90 percent of app users
-5. The buttons in the app should have rounded buttons
-6. The home screen of the app should show the logo of this project
+8. The car control buttons in the app should be easy to understand for 90 percent of drivers
+9. The app should be usable and look similar on different phone sizes
+10. The app should be aesthetically pleasing for 80 percent of app users
+11. The app should have a consistent color scheme to 90 percent of app users
+12. The buttons in the app should have rounded buttons
+13. The home screen of the app should show the logo of this project
 
 ## Implementation
 ### App
 - To fulfil the requirements of a remote controller we developed an android app that sends commands to the car via bluetooth
-- 
-- To get these commands of the app to the car, the commands are written to the Bluetooth stream
+- The app has a screen for drivers with a vertical slider representing the speed of the car and a horizontal slider representing the steering of the car
+- The vertical slider for the speed is set to only accept 20 percent increments
+- The horizontal slider for the steering is set to only accept 5 percent increments
+- To get the speed and steering commands of the app to the car, the commands are written to the Bluetooth stream
+- Simple drive and stop commands can be sent by pressing the 'START' or 'STOP' button
+- To represent a consistent color scheme we used a James Bond color scheme (Grey, Gold, Black and blood red)  
 
 ### Car
 - On the side of the car, the input is read from the Bluetooth Serial 
