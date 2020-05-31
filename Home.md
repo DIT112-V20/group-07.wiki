@@ -9,12 +9,12 @@ This project has been part of the course '_Mini Project: Systems Development'_ i
 Delivering goods in an urban environment is a challenge. There are many solutions out there that do their job but leave room for improvement. Our vision is to build an automated system for delivering goods to the end customer. This means that a user can place an order and gets it delivered by autonomous vehicles.    
 
 ### Team Members
-[Oscar Hjern](https://github.com/oscarhjern)
-[Maja Wennroth](https://github.com/majawennroth)   
-[Mikael Höije](https://github.com/mikaelhoije)
-[Jakob Sixten](https://github.com/sijakob)
-[Johann Tammen](https://github.com/johann-tam) 
-[Maximilien Uddgren](https://github.com/WhiteMaken)
+* [Oscar Hjern](https://github.com/oscarhjern)
+* [Maja Wennroth](https://github.com/majawennroth)   
+* [Mikael Höije](https://github.com/mikaelhoije)
+* [Jakob Sixten](https://github.com/sijakob)
+* [Johann Tammen](https://github.com/johann-tam) 
+* [Maximilien Uddgren](https://github.com/WhiteMaken)
 
 ### Contact 
 To contact the team with questions regarding the 007-project, please create an issue and a team member will assist you with your inquiry. To contact the team regarding questions of the Smartcar platform, please direct your questions towards [@platisd](https://github.com/platisd). To come in contact with individual team members we have linked their profiles on this page. The rest is up to you, good luck! 
