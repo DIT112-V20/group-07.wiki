@@ -17,10 +17,10 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 10. The car should turn to the right if there is no object on the right side of the car when it has stopped because of an object in front of the car  
 
 ### Non-Functional Requirements 
-11. The car should detect obstacles in front of the car 99% of the time
-12. The car should detect obstacles to the left of the car 90% of the time
-13. The car should detect obstacles to the right of the car 90% of the time
-14. The car should drive around the object smoothly 
+1. The car should detect obstacles in front of the car 99% of the time
+2. The car should detect obstacles to the left of the car 90% of the time
+3. The car should detect obstacles to the right of the car 90% of the time
+4. The car should drive around the object smoothly 
 
 ## Implementation
 ### Car
