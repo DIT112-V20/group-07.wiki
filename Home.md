@@ -6,7 +6,7 @@ Here you can find the feature specifications and requirements for our Milestones
 This project has been part of the course '_Mini Project: Systems Development'_ in the program Software Engineering and Management at the University of Gothenburg and Chalmers University of Technology, during the spring of 2020. The course is 7,5 HEC (credits) and aims to provide the students with hands-on experience in software project development, by using problem-based learning. The goal of the student team was to develop a proof of concept (MVP) that demonstrates the Smartcar library's capabilities, provided by [@platisd](https://github.com/platisd), by integrating the software to a hardware platform within a multi-tier system. Because of Convid-19 have the project-course been taught online and the team has completed the project remotely.
 
 ## Vision
-Delivering goods in an urban environment is a challenge. There are many solutions out there that do their job but leave room for improvement. Our vision is to build an automated system for delivering goods to the end customer. This means that a user can place an order and gets it delivered by autonomous vehicles.    
+Our vision is to build an automated system for delivering goods to the end customer. This means that a user can place an order and gets it delivered by autonomous vehicles. Delivering goods in an urban environment is a major challenge and there are many solutions out there that do their job, but they all leave room for improvement. We want a solution that shows the customer the location of their goods at all times, and reliably deliver the goods to the customer with the press of a button.
 
 ### Team Members
 * [Oscar Hjern](https://github.com/oscarhjern)
