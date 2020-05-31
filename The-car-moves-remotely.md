@@ -20,18 +20,18 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 
 ## Requeirments 
 ### Functional Requierments
-- The car should be able to connect to a remote controller
-- The car should be able to be stopped remotely
-- The car should be able to drive forward on a remote command
-- The steering of the car should be controllable by 5 degree increments to each side
-- The speed of the car should adjustable in five speed settings 
-- The app should allow drivers to manually connect to a Smartcar
-- The car should stop when the remote connection is lost
+1. The car should be able to connect to a remote controller
+2. The car should be able to be stopped remotely
+3. The car should be able to drive forward on a remote command
+4. The steering of the car should be controllable by 5 degree increments to each side
+5. The speed of the car should adjustable in five speed settings 
+6. The app should allow drivers to manually connect to a Smartcar
+7. The car should stop when the remote connection is lost
 
 ### Non-Functional Requierments 
-- The car control buttons in the app should be easy to understand for 90 percent of drivers
-- The app should be usable and look similar on different phone sizes
-- The app should be aesthetically pleasing for 80 percent of app users
-- The app should have a consistent color scheme to 90 percent of app users
-- The buttons in the app should have rounded buttons
-- The home screen of the app should show the logo of this project
+1. The car control buttons in the app should be easy to understand for 90 percent of drivers
+2. The app should be usable and look similar on different phone sizes
+3. The app should be aesthetically pleasing for 80 percent of app users
+4. The app should have a consistent color scheme to 90 percent of app users
+5. The buttons in the app should have rounded buttons
+6. The home screen of the app should show the logo of this project
