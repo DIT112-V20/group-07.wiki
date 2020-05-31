@@ -3,6 +3,17 @@
 ### [User Stories](https://github.com/DIT112-V20/group-07/milestone/6?closed=1)
 Please press the _'User Stories'_ header to see all issues related to the milestone.
 
+## Requirements 
+### Functional Requirements 
+- The end-user should have access to an interface that allows him to set a delivery location.
+- The driver should have access to an interface that allows him to drive the car.
+- The application should contain interfaces for both the end-user and the driver.
+- The user should be able to choose whether he's a driver or an end-user.
+
+
+### Non-Functional Requirements 
+- The user should be able to choose to set a delivery location by typing his address.
+
 ## Implementation
 ### App
 - We created a selection screen from which you select if you are a user or a driver. If you select driver, you end up in the drivers screen which has controllers for the car and a map button which would send you to the map and you can see where to go. If you select the user, you end up in the map where you can set you delivery address and also follow the car as it approaches your destination.
