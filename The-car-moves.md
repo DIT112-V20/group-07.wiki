@@ -2,6 +2,22 @@
 ### [User Stories](https://github.com/DIT112-V20/group-07/milestone/2?closed=1)
 Please press the _'User Stories'_ header to see all issues related to the milestone.
 
+## Requirements 
+### Functional Requirements 
+1. The car should be able to move forward
+2. The car should be able to move backward
+3. The car should be able to stop when moving 
+4.  The car should be able to turn to the left when moving forward & backward 
+5. The car should be able to turn to the right when moving forward & backward 
+6. The car should drive straight when moving forward 
+7.  The car should drive straight when moving backward 
+8. The car should be able to drive a specified distance 
+
+### Non-Functional Requirements 
+10. The car should not deviate more than 5° from a straight line when driving forward 
+11. The car should not deviate more than 5° from a straight line when driving backward 
+12. The car should not deviate more than 3 cm from the specified distance when driving a specified distance 
+
 ## Implementation
 ### Car 
 - By testing, we have come up with an offset angle to make the car go more straight. The car tends to go more to the right when driving forward than backward. The offset angles are therefore hardcoded to be -11.5 for moving forward and -6.7 
@@ -14,18 +30,3 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 ## Value Delivered
 - The car drives straight
 - Developers can test their code on the platform and see what effect it has on the car 
-
-## Requeirments 
-### Functional Requirements 
-- The car should be able to move forward
-- The car should be able to move backward
-- The car should be able to stop when moving 
-- The car should be able to turn to the left when moving forward & backward 
-- The car should be able to turn to the right when moving forward & backward 
-- The car should drive straight when moving forward 
-- The car should drive straight when moving backward 
-- The car should be able to drive a specified distance 
-
-### Non-Functional Requierments 
-- 
-
