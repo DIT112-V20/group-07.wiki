@@ -31,7 +31,7 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 - To represent a consistent color scheme we used a James Bond color scheme (Grey, Gold, Black and blood red)  
 
 ### Car
-- On the side of the car, the input is read from the Bluetooth Serial 
+- The steering and speed commands are read from the Bluetooth Serial 
 - The commands are translated and parsed into methods calls, to move and control the car
 - When the car loses connection it stops by a callback method
 - A constant blue light indicates that the car is connected to Bluetooth, a blinking that the connection was lost
