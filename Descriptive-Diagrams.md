@@ -3,5 +3,3 @@
 
 ## Use-Case Diagram 
 ![Use_case_diagram](https://user-images.githubusercontent.com/55100710/83340794-ba47e480-a2dc-11ea-9bea-42ce948aea52.jpg)
-
-## Class Diagram 
