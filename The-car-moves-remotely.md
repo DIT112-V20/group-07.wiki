@@ -22,19 +22,19 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 
 ## Implementation
 ### App
-- To fulfil the requirements of a remote controller we developed an android app that sends commands to the car via bluetooth
-- The app has a screen for drivers with a vertical slider representing the speed of the car and a horizontal slider representing the steering of the car
-- The vertical slider for the speed is set to only accept 20 percent increments
-- The horizontal slider for the steering is set to only accept 5 percent increments
-- To get the speed and steering commands of the app to the car, the commands are written to the Bluetooth stream
-- Simple drive and stop commands can be sent by pressing the 'START' or 'STOP' buttons
-- To represent a consistent color scheme we used a James Bond color scheme (Grey, Gold, Black and blood red)  
+- To fulfil the requirements of a remote controller we developed an android app that sends commands to the car via bluetooth.
+- The app has a screen for drivers with a vertical slider representing the speed of the car and a horizontal slider representing the steering of the car.
+- The vertical slider for the speed is set to only accept 20 percent increments.
+- The horizontal slider for the steering is set to only accept 5 percent increments.
+- To get the speed and steering commands of the app to the car, the commands are written to the Bluetooth stream.
+- Simple drive and stop commands can be sent by pressing the 'START' or 'STOP' buttons.
+- To represent a consistent color scheme we used a James Bond color scheme (Grey, Gold, Black and blood red).  
 
 ### Car
-- The steering and speed commands are read from the Bluetooth Serial 
-- The commands are translated and parsed into methods calls, to move and control the car
-- When the car loses connection it stops by a callback method
-- A constant blue light indicates that the car is connected to Bluetooth, a blinking that the connection was lost
+- The steering and speed commands are read from the Bluetooth Serial.
+- The commands are translated and parsed into methods calls, to move and control the car.
+- When the car loses connection it stops by a callback method.
+- A constant blue light indicates that the car is connected to Bluetooth, a blinking that the connection was lost.
 
 ## Value delivered
 - Controlling the car based on users input in real-time
