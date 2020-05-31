@@ -13,12 +13,12 @@ Please press the _'User Stories'_ header to see all issues related to the milest
 7. The car should stop when the remote connection is lost.
 
 ### Non-Functional Requirements 
-8. The car control buttons in the app should be easy to understand for 90 percent of drivers.
-9. The app should be usable and look similar on different phone sizes.
-10. The app should be aesthetically pleasing for 80 percent of app users.
-11. The app should have a consistent color scheme to 90 percent of app users.
-12. The buttons in the app should have rounded buttons.
-13. The home screen of the app should show the logo of this project.
+1. The car control buttons in the app should be easy to understand for 90 percent of drivers.
+2. The app should be usable and look similar on different phone sizes.
+3. The app should be aesthetically pleasing for 80 percent of app users.
+4. The app should have a consistent color scheme to 90 percent of app users.
+5. The buttons in the app should have rounded buttons.
+6. The home screen of the app should show the logo of this project.
 
 ## Implementation
 ### App
